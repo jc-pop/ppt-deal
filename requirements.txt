@@ -4,3 +4,4 @@ opencv-python==4.8.0.76
 numpy==1.26.4
 pytesseract==0.3.10
 pyinstaller==6.0.0
+customtkinter==5.2.2
